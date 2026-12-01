@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DYL Joyas | Elegancia que brilla</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #080808;
+      color: #f5f0e5;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      text-align: center;
+      padding: 35px 15px;
+      border-bottom: 1px solid #b99a55;
+    }
+
+    .logo {
+      color: #d8b76a;
+      font-size: 38px;
+      letter-spacing: 6px;
+      font-weight: bold;
+    }
+
+    header p {
+      margin-top: 10px;
+      color: #c9b98e;
+      letter-spacing: 2px;
+      font-size: 12px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 18px 10px;
+      border-bottom: 1px solid #29251c;
+    }
+
+    nav a {
+      color: #d8b76a;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 65px 20px;
+      background: linear-gradient(135deg, #17140e, #080808);
+    }
+
+    .hero h1 {
+      color: #d8b76a;
+      font-size: 30px;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      color: #ddd4c1;
+      line-height: 1.7;
+      margin-bottom: 25px;
+    }
+
+    .boton {
+      display: inline-block;
+      background: #c6a45b;
+      color: #080808;
+      padding: 13px 22px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .catalogo {
+      padding: 45px 18px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .catalogo h2 {
+      text-align: center;
+      color: #d8b76a;
+      font-size: 27px;
+      margin-bottom: 12px;
+    }
+
+    .descripcion {
+      text-align: center;
+      color: #aaa;
+      margin-bottom: 30px;
+    }
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .producto {
+      background: #141414;
+      border: 1px solid #393020;
+      border-radius: 8px;
+      overflow: hidden;
+      text-align: center;
+      padding-bottom: 20px;
+    }
+
+    .producto img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      background: #201c15;
+    }
+
+    .producto h3 {
+      color: #d8b76a;
+      margin: 18px 10px 10px;
+    }
+
+    .producto p {
+      color: #aaa;
+      margin: 10px;
+    }
+
+    .producto .boton {
+      margin-top: 10px;
+    }
+
+    .contacto {
+      text-align: center;
+      padding: 45px 20px;
+      background: #14120e;
+    }
+
+    .contacto h2 {
+      color: #d8b76a;
+      margin-bottom: 20px;
+    }
+
+    .contacto p {
+      color: #ccc;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #777;
+      font-size: 12px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">DYL JOYAS</div>
+    <p>ELEGANCIA EN CADA DETALLE</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section class="hero" id="inicio">
+    <h1>Brillá con tu estilo</h1>
+    <p>
+      Cadenas, dijes y pulseras.<br>
+      Enchapados en oro de 18K y plata 925.<br>
+      Productos por encargo.
+    </p>
+    <a href="#catalogo" class="boton">Ver catálogo</a>
+  </section>
+
+  <section class="catalogo" id="catalogo">
+    <h2>Nuestros productos</h2>
+    <p class="descripcion">
+      Descubrí nuestros modelos y consultá por WhatsApp.
+    </p>
+
+    <div class="productos">
+
+      <article class="producto">
+        <img src="https://placehold.co/600x600/201c15/d8b76a?text=Cadenas"
+             alt="Cadenas">
+        <h3>Cadenas</h3>
+        <p>Consultá por modelos disponibles.</p>
+        <a class="boton"
+           href="https://wa.me/5493471614536?text=Hola%2C%20quisiera%20consultar%20por%20cadenas"
+           target="_blank">Consultar</a>
+      </article>
+
+      <article class="producto">
+        <img src="https://placehold.co/600x600/201c15/d8b76a?text=Dijes"
+             alt="Dijes">
+        <h3>Dijes</h3>
+        <p>Consultá por modelos disponibles.</p>
+        <a class="boton"
+           href="https://wa.me/5493471614536?text=Hola%2C%20quisiera%20consultar%20por%20dijes"
+           target="_blank">Consultar</a>
+      </article>
+
+      <article class="producto">
+        <img src="https://placehold.co/600x600/201c15/d8b76a?text=Pulseras"
+             alt="Pulseras">
+        <h3>Pulseras</h3>
+        <p>Consultá por modelos disponibles.</p>
+        <a class="boton"
+           href="https://wa.me/5493471614536?text=Hola%2C%20quisiera%20consultar%20por%20pulseras"
+           target="_blank">Consultar</a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="contacto" id="contacto">
+    <h2>Contactanos</h2>
+    <p>Estamos para ayudarte a elegir tu próxima joya.</p>
+
+    <p>WhatsApp: 3471 614536</p>
+    <a class="boton"
+       href="https://wa.me/5493471614536"
+       target="_blank">Escribinos</a>
+
+    <p style="margin-top:25px">WhatsApp: 3471 678241</p>
+    <a class="boton"
+       href="https://wa.me/5493471678241"
+       target="_blank">Escribinos</a>
+  </section>
+
+  <footer>
+    © 2026 DYL Joyas. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
